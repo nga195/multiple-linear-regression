@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_reciprocal_trans1",
+  "source_file": "code/regression_analysis_1.sas",
+  "source_blob_sha": "85013b692771526029684e261ce35db8cce24263",
+  "source_commit": "91a1d105b60aa74bf08900637917f035e2d9f745",
+  "notes": "PROC PLOT, CORR, REG (ridge/outvif) and PRINT steps of the script on 40 sample rows inline in place of the CSV read; the stepwise/rsquare steps are not part of this bundle."
+}

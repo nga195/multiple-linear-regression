@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_log_trans2",
+  "source_file": "code/regression_analysis_2.sas",
+  "source_blob_sha": "b355587dcd5b8903c83867277f8f7713f2a356cb",
+  "source_commit": "91a1d105b60aa74bf08900637917f035e2d9f745",
+  "notes": "PROC PLOT, CORR, REG (ridge/outvif) and PRINT steps of the script on 40 sample rows inline in place of the CSV read; the stepwise/rsquare steps are not part of this bundle."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-28T04:16:00Z",
+  "_captured_run_id": "r_91136f78b6794077b4710b4286e1f9ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC PLOT produced 4 plot(s) from 40 observations.",
+    "OUTEST dataset WORK.R written with 23 observations.",
+    "PROC PRINT completed: 23 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
